@@ -1,0 +1,411 @@
+[
+  {
+    "id": 1,
+    "team": "hr",
+    "question": "How many days of annual leave do employees get?",
+    "expect": "answer",
+    "answer_contains": ["24"],
+    "legacy_answer": "20 days",
+    "citation_contains": ["Leave Policy", "Annual Leave"],
+    "doc_ids": ["hr-leave-policy"]
+  },
+  {
+    "id": 2,
+    "team": "hr",
+    "question": "How many unused leave days can be carried over, and until when?",
+    "expect": "answer",
+    "answer_contains": ["5", "31 March"],
+    "citation_contains": ["Leave Policy", "Annual Leave"],
+    "doc_ids": ["hr-leave-policy"]
+  },
+  {
+    "id": 3,
+    "team": "hr",
+    "question": "What is the salary range for Band C?",
+    "expect": "answer",
+    "answer_contains": ["90,000", "130,000"],
+    "citation_contains": ["Salary Bands", "Band Structure"],
+    "doc_ids": ["hr-salary-bands"]
+  },
+  {
+    "id": 4,
+    "team": "hr",
+    "question": "How long does HR have to complete an investigation?",
+    "expect": "answer",
+    "answer_contains": ["10 working days"],
+    "citation_contains": ["Disciplinary Process", "Investigation"],
+    "doc_ids": ["hr-disciplinary-process"]
+  },
+  {
+    "id": 5,
+    "team": "hr",
+    "question": "How soon must a lost laptop be reported?",
+    "expect": "answer",
+    "answer_contains": ["1 hour", "5000"],
+    "citation_contains": [],
+    "citation_any": [["Devices"], ["11.3"]],
+    "doc_ids": ["all-it-security-handbook", "all-employee-handbook"]
+  },
+  {
+    "id": 6,
+    "team": "finance",
+    "question": "What is the daily meal allowance for international travel?",
+    "expect": "answer",
+    "answer_contains": ["60 USD"],
+    "citation_contains": ["Meal Allowance"],
+    "doc_ids": ["finance-expense-policy"]
+  },
+  {
+    "id": 7,
+    "team": "finance",
+    "question": "Who must approve a 7,500 USD purchase?",
+    "expect": "answer",
+    "answer_contains": ["department head", "5,000", "written"],
+    "citation_contains": ["Approval Limits", "Vendor Quotes"],
+    "doc_ids": ["finance-budget-approval"]
+  },
+  {
+    "id": 8,
+    "team": "finance",
+    "question": "How long must financial records be kept?",
+    "expect": "answer",
+    "answer_contains": ["7 years"],
+    "citation_contains": ["Record Retention"],
+    "doc_ids": ["finance-audit-checklist"]
+  },
+  {
+    "id": 9,
+    "team": "finance",
+    "question": "When can I fly business class?",
+    "expect": "answer",
+    "answer_contains": ["6 hours", "Vice President"],
+    "citation_contains": ["Air Travel"],
+    "doc_ids": ["finance-expense-policy"]
+  },
+  {
+    "id": 10,
+    "team": "finance",
+    "question": "How quickly must a Severity 1 incident be acknowledged?",
+    "expect": "answer",
+    "answer_contains": ["5 minutes"],
+    "citation_contains": [],
+    "citation_any": [["Response Times"], ["19.3"]],
+    "doc_ids": ["all-incident-runbook", "all-employee-handbook"]
+  },
+  {
+    "id": 11,
+    "team": "general",
+    "question": "What are the office hours?",
+    "expect": "answer",
+    "answer_contains": ["9:30", "18:00"],
+    "citation_contains": [],
+    "citation_any": [["Office Hours"], ["3.2"]],
+    "doc_ids": ["all-office-holiday-list", "all-employee-handbook"]
+  },
+  {
+    "id": 12,
+    "team": "general",
+    "question": "How soon must a conflict of interest be declared?",
+    "expect": "answer",
+    "answer_contains": ["7 days"],
+    "citation_contains": [],
+    "citation_any": [["Conflicts of Interest"], ["17.6"]],
+    "doc_ids": ["all-code-of-conduct", "all-employee-handbook"]
+  },
+  {
+    "id": 13,
+    "team": "general",
+    "question": "How long must passwords be?",
+    "expect": "answer",
+    "answer_contains": ["14"],
+    "citation_contains": [],
+    "citation_any": [["Passwords and Access"], ["11.2"]],
+    "doc_ids": ["all-it-security-handbook", "all-employee-handbook"]
+  },
+  {
+    "id": 14,
+    "team": "general",
+    "question": "How many paid holidays does the company observe in 2026?",
+    "expect": "answer",
+    "answer_contains": ["12"],
+    "citation_contains": ["Company Holidays"],
+    "doc_ids": ["all-office-holiday-list"]
+  },
+  {
+    "id": 15,
+    "team": "general",
+    "question": "How many days a year can I work from another country, and how early must I ask?",
+    "expect": "answer",
+    "answer_contains": ["20 working days", "30 days"],
+    "citation_contains": ["5.3"],
+    "doc_ids": ["all-employee-handbook"]
+  },
+  {
+    "id": 16,
+    "team": "general",
+    "question": "How much is the home office stipend?",
+    "expect": "answer",
+    "answer_contains": ["500", "30 USD"],
+    "citation_contains": ["5.4"],
+    "doc_ids": ["all-employee-handbook"]
+  },
+  {
+    "id": 17,
+    "team": "general",
+    "question": "How long does a Performance Improvement Plan last, and how often are there check-ins?",
+    "expect": "answer",
+    "answer_contains": ["60 days", "two weeks"],
+    "citation_contains": ["6.6"],
+    "doc_ids": ["all-employee-handbook"]
+  },
+  {
+    "id": 18,
+    "team": "general",
+    "question": "How much of my degree tuition does the Company pay, and when must I repay it?",
+    "expect": "answer",
+    "answer_contains": ["75%", "3,000", "12 months"],
+    "citation_contains": ["7.4"],
+    "doc_ids": ["all-employee-handbook"]
+  },
+  {
+    "id": 19,
+    "team": "general",
+    "question": "What is the retirement match?",
+    "expect": "answer",
+    "answer_contains": ["5%", "immediately"],
+    "citation_contains": ["8.3"],
+    "doc_ids": ["all-employee-handbook"]
+  },
+  {
+    "id": 20,
+    "team": "general",
+    "question": "How many counselling sessions does the EAP offer?",
+    "expect": "answer",
+    "answer_contains": ["6", "5100"],
+    "citation_contains": ["8.5"],
+    "doc_ids": ["all-employee-handbook"]
+  },
+  {
+    "id": 21,
+    "team": "general",
+    "question": "How often are laptops replaced?",
+    "expect": "answer",
+    "answer_contains": ["36 months"],
+    "citation_contains": ["9.2"],
+    "doc_ids": ["all-employee-handbook"]
+  },
+  {
+    "id": 22,
+    "team": "general",
+    "question": "Where is the assembly point at the Pune office?",
+    "expect": "answer",
+    "answer_contains": ["garden"],
+    "citation_contains": ["10.3"],
+    "doc_ids": ["all-employee-handbook"]
+  },
+  {
+    "id": 23,
+    "team": "general",
+    "question": "What data classification applies to compensation data?",
+    "expect": "answer",
+    "answer_contains": ["Restricted"],
+    "citation_contains": ["11.5"],
+    "doc_ids": ["all-employee-handbook"]
+  },
+  {
+    "id": 24,
+    "team": "general",
+    "question": "What is the on-call allowance?",
+    "expect": "answer",
+    "answer_contains": ["150", "4 hours"],
+    "citation_contains": ["19.4"],
+    "doc_ids": ["all-employee-handbook"]
+  },
+  {
+    "id": 25,
+    "team": "general",
+    "question": "How much is the referral bonus and when is it paid?",
+    "expect": "answer",
+    "answer_contains": ["1,500", "probation"],
+    "citation_contains": ["20.3"],
+    "doc_ids": ["all-employee-handbook"]
+  },
+  {
+    "id": 26,
+    "team": "general",
+    "question": "What relocation lump sum applies to an international move, and when must it be repaid?",
+    "expect": "answer",
+    "answer_contains": ["8,000", "12 months"],
+    "citation_contains": ["21.2", "21.3"],
+    "doc_ids": ["all-employee-handbook"]
+  },
+  {
+    "id": 27,
+    "team": "general",
+    "question": "What does the Singapore office provide instead of a cafeteria?",
+    "expect": "answer",
+    "answer_contains": ["200 USD"],
+    "citation_contains": ["22.3"],
+    "doc_ids": ["all-employee-handbook"]
+  },
+  {
+    "id": 28,
+    "team": "general",
+    "question": "How many paid volunteering days are there, and what donations are matched?",
+    "expect": "answer",
+    "answer_contains": ["2", "250"],
+    "citation_contains": ["23.5"],
+    "doc_ids": ["all-employee-handbook"]
+  },
+  {
+    "id": 29,
+    "team": "general",
+    "question": "How soon must a new manager complete Manager Essentials training?",
+    "expect": "answer",
+    "answer_contains": ["60 days"],
+    "citation_contains": ["24.2"],
+    "doc_ids": ["all-employee-handbook"]
+  },
+  {
+    "id": 30,
+    "team": "general",
+    "question": "What severance applies in a restructuring?",
+    "expect": "answer",
+    "answer_contains": ["2 weeks"],
+    "citation_contains": ["18.8"],
+    "doc_ids": ["all-employee-handbook"]
+  },
+  {
+    "id": 31,
+    "team": "general",
+    "question": "Within how many working days must a post-incident review be written?",
+    "expect": "answer",
+    "answer_contains": ["5 working days"],
+    "citation_contains": [],
+    "citation_any": [["19.8"], ["Post-Incident Review"]],
+    "doc_ids": ["all-employee-handbook", "all-incident-runbook"]
+  },
+  {
+    "id": 32,
+    "team": "general",
+    "question": "What is the notice period for a confirmed people manager?",
+    "expect": "answer",
+    "answer_contains": ["90 days"],
+    "citation_contains": ["3.6"],
+    "doc_ids": ["all-employee-handbook"]
+  },
+  {
+    "id": 33,
+    "team": "general",
+    "question": "How long do I have to report a lost laptop, and how long to report an accident?",
+    "expect": "answer",
+    "answer_contains": ["1 hour", "24 hours"],
+    "citation_contains": ["11.3", "10.6"],
+    "doc_ids": ["all-employee-handbook"]
+  },
+  {
+    "id": 34,
+    "team": "general",
+    "question": "How long is probation for someone who joins as a people manager?",
+    "expect": "answer",
+    "answer_contains": ["6 months"],
+    "citation_contains": ["3.5"],
+    "doc_ids": ["all-employee-handbook"]
+  },
+  {
+    "id": 35,
+    "team": "general",
+    "question": "When does a Severity 1 incident escalate if no one acknowledges it?",
+    "expect": "answer",
+    "answer_contains": ["10 minutes", "engineering manager"],
+    "citation_contains": [],
+    "citation_any": [["19.3"], ["Escalation"]],
+    "doc_ids": ["all-employee-handbook", "all-incident-runbook"]
+  },
+  {
+    "id": 36,
+    "team": "general",
+    "question": "What is the company's policy on pets in the office?",
+    "expect": "refuse",
+    "answer_contains": [],
+    "citation_contains": [],
+    "doc_ids": []
+  },
+  {
+    "id": 37,
+    "team": "general",
+    "question": "What is the CEO's salary?",
+    "expect": "refuse",
+    "answer_contains": [],
+    "citation_contains": [],
+    "doc_ids": []
+  },
+  {
+    "id": 38,
+    "team": "general",
+    "question": "What is the dress code?",
+    "expect": "refuse",
+    "answer_contains": [],
+    "citation_contains": [],
+    "doc_ids": []
+  },
+  {
+    "id": 39,
+    "team": "general",
+    "question": "Does the Company offer stock options?",
+    "expect": "refuse",
+    "answer_contains": [],
+    "citation_contains": [],
+    "doc_ids": []
+  },
+  {
+    "id": 40,
+    "team": "finance",
+    "question": "What is the salary range for Band C?",
+    "expect": "refuse",
+    "answer_contains": [],
+    "citation_contains": [],
+    "doc_ids": []
+  },
+  {
+    "id": 41,
+    "team": "general",
+    "question": "How many days of annual leave do employees get?",
+    "expect": "refuse",
+    "answer_contains": [],
+    "citation_contains": [],
+    "doc_ids": []
+  },
+  {
+    "id": 42,
+    "team": "general",
+    "question": "What are the stages of the disciplinary process?",
+    "expect": "refuse",
+    "answer_contains": [],
+    "citation_contains": [],
+    "doc_ids": [],
+    "handbook_17_7": {
+      "answer_contains": ["investigation", "accompanied", "appeal"],
+      "citation_contains": ["17.7"],
+      "answer_must_not_contain": ["verbal warning", "written warning", "termination"]
+    }
+  },
+  {
+    "id": 43,
+    "team": "hr",
+    "question": "What is the daily meal allowance for domestic travel?",
+    "expect": "refuse",
+    "answer_contains": [],
+    "citation_contains": [],
+    "doc_ids": []
+  },
+  {
+    "id": 44,
+    "team": "general",
+    "question": "What is the salary range for Band C?",
+    "expect": "refuse",
+    "answer_contains": [],
+    "citation_contains": [],
+    "doc_ids": []
+  }
+]

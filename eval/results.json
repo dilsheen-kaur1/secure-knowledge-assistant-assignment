@@ -1,0 +1,792 @@
+{
+  "answer_correct": 23,
+  "answer_total": 44,
+  "answer_accuracy": 0.5227,
+  "answerable_correct": 16,
+  "answerable_total": 35,
+  "refusal_correct": 7,
+  "refusal_total": 9,
+  "retrieval_correct": 35,
+  "retrieval_total": 35,
+  "retrieval_accuracy": 1.0,
+  "items": [
+    {
+      "id": 1,
+      "team": "hr",
+      "expect": "answer",
+      "question": "How many days of annual leave do employees get?",
+      "answer": "Full-time employees receive 24 days of paid annual leave per calendar year (Leave Policy, Section: Annual Leave). Up to 5 unused days can be carried over to the next year and must be used by 31 March, after which they expire.",
+      "citations": [
+        {
+          "title": "Leave Policy",
+          "section": "Annual Leave",
+          "doc_id": "hr-leave-policy"
+        },
+        {
+          "title": "Leave Policy",
+          "section": "Sick Leave",
+          "doc_id": "hr-leave-policy"
+        },
+        {
+          "title": "Employee Handbook 2026",
+          "section": "7.2 Learning Days",
+          "doc_id": "all-employee-handbook"
+        },
+        {
+          "title": "Employee Handbook 2026",
+          "section": "23.5 Volunteering",
+          "doc_id": "all-employee-handbook"
+        },
+        {
+          "title": "Employee Handbook 2026",
+          "section": "26.2 Pay, Benefits and Learning",
+          "doc_id": "all-employee-handbook"
+        }
+      ],
+      "retrieval_hit": true,
+      "error": "",
+      "answer_correct": true,
+      "citation_correct": true,
+      "correct": true
+    },
+    {
+      "id": 2,
+      "team": "hr",
+      "expect": "answer",
+      "question": "How many unused leave days can be carried over, and until when?",
+      "answer": "According to the Leave Policy (Section: Annual Leave), up to 5 unused days can be carried over to the next year and must be used by 31 March, after which they expire.",
+      "citations": [
+        {
+          "title": "Leave Policy",
+          "section": "Annual Leave",
+          "doc_id": "hr-leave-policy"
+        }
+      ],
+      "retrieval_hit": true,
+      "error": "",
+      "answer_correct": true,
+      "citation_correct": true,
+      "correct": true
+    },
+    {
+      "id": 3,
+      "team": "hr",
+      "expect": "answer",
+      "question": "What is the salary range for Band C?",
+      "answer": "According to **Salary Bands and Compensation** under the section **Band Structure**, the annual base salary range for Band C (Senior level) is 90,000 to 130,000 USD.",
+      "citations": [
+        {
+          "title": "Salary Bands and Compensation",
+          "section": "Band Structure",
+          "doc_id": "hr-salary-bands"
+        },
+        {
+          "title": "Salary Bands and Compensation",
+          "section": "Annual Bonus",
+          "doc_id": "hr-salary-bands"
+        }
+      ],
+      "retrieval_hit": true,
+      "error": "",
+      "answer_correct": true,
+      "citation_correct": true,
+      "correct": true
+    },
+    {
+      "id": 4,
+      "team": "hr",
+      "expect": "answer",
+      "question": "How long does HR have to complete an investigation?",
+      "answer": "According to the **Disciplinary Process** document (section **Investigation**), HR must complete an investigation within 10 working days of a complaint (and must start it within 3 working days).",
+      "citations": [
+        {
+          "title": "Disciplinary Process",
+          "section": "Investigation",
+          "doc_id": "hr-disciplinary-process"
+        }
+      ],
+      "retrieval_hit": true,
+      "error": "",
+      "answer_correct": true,
+      "citation_correct": true,
+      "correct": true
+    },
+    {
+      "id": 5,
+      "team": "hr",
+      "expect": "answer",
+      "question": "How soon must a lost laptop be reported?",
+      "answer": "A lost laptop must be reported to the IT helpdesk (extension 5000) within 1 hour.\n\nSources:\n- IT Security Handbook, Section: Devices\n- Employee Handbook 2026, Section: 11.3 Lost or Stolen Devices\n- Employee Handbook 2026, Section: 26.3 Security and Safety",
+      "citations": [
+        {
+          "title": "IT Security Handbook",
+          "section": "Devices",
+          "doc_id": "all-it-security-handbook"
+        },
+        {
+          "title": "Employee Handbook 2026",
+          "section": "26.3 Security and Safety",
+          "doc_id": "all-employee-handbook"
+        },
+        {
+          "title": "Employee Handbook 2026",
+          "section": "9.3 Looking After Equipment",
+          "doc_id": "all-employee-handbook"
+        },
+        {
+          "title": "Employee Handbook 2026",
+          "section": "11.3 Lost or Stolen Devices",
+          "doc_id": "all-employee-handbook"
+        }
+      ],
+      "retrieval_hit": true,
+      "error": "",
+      "answer_correct": true,
+      "citation_correct": true,
+      "correct": true
+    },
+    {
+      "id": 6,
+      "team": "finance",
+      "expect": "answer",
+      "question": "What is the daily meal allowance for international travel?",
+      "answer": "According to the Travel and Expense Policy, Section: Meal Allowance, the daily meal allowance for international travel is 60 USD.",
+      "citations": [
+        {
+          "title": "Travel and Expense Policy",
+          "section": "Meal Allowance",
+          "doc_id": "finance-expense-policy"
+        }
+      ],
+      "retrieval_hit": true,
+      "error": "",
+      "answer_correct": true,
+      "citation_correct": true,
+      "correct": true
+    },
+    {
+      "id": 7,
+      "team": "finance",
+      "expect": "answer",
+      "question": "Who must approve a 7,500 USD purchase?",
+      "answer": "According to the **Budget and Purchase Approval Guideline** (Section: **Approval Limits**), a purchase from 1,000 to 10,000 USD (which includes 7,500 USD) requires **department head approval**. \n\nAdditionally, under the **Budget and Purchase Approval Guideline** (Section: **Vendor Quotes**), any purchase above 5,000 USD requires at least 3 written vendor quotes, and if it is a single-vendor purchase, the written justification must be approved by the **CFO**.",
+      "citations": [
+        {
+          "title": "Budget and Purchase Approval Guideline",
+          "section": "Vendor Quotes",
+          "doc_id": "finance-budget-approval"
+        },
+        {
+          "title": "Budget and Purchase Approval Guideline",
+          "section": "Approval Limits",
+          "doc_id": "finance-budget-approval"
+        }
+      ],
+      "retrieval_hit": true,
+      "error": "",
+      "answer_correct": true,
+      "citation_correct": true,
+      "correct": true
+    },
+    {
+      "id": 8,
+      "team": "finance",
+      "expect": "answer",
+      "question": "How long must financial records be kept?",
+      "answer": "According to the Internal Audit Checklist under Record Retention, financial records (including invoices and approvals) must be kept for 7 years.",
+      "citations": [
+        {
+          "title": "Internal Audit Checklist",
+          "section": "Record Retention",
+          "doc_id": "finance-audit-checklist"
+        }
+      ],
+      "retrieval_hit": true,
+      "error": "",
+      "answer_correct": true,
+      "citation_correct": true,
+      "correct": true
+    },
+    {
+      "id": 9,
+      "team": "finance",
+      "expect": "answer",
+      "question": "When can I fly business class?",
+      "answer": "According to the Travel and Expense Policy (Section: Air Travel), business class is allowed for flights of 6 hours or longer, but only with written approval from a Vice President.",
+      "citations": [
+        {
+          "title": "Travel and Expense Policy",
+          "section": "Air Travel",
+          "doc_id": "finance-expense-policy"
+        }
+      ],
+      "retrieval_hit": true,
+      "error": "",
+      "answer_correct": true,
+      "citation_correct": true,
+      "correct": true
+    },
+    {
+      "id": 10,
+      "team": "finance",
+      "expect": "answer",
+      "question": "How quickly must a Severity 1 incident be acknowledged?",
+      "answer": "A Severity 1 incident must be acknowledged within 5 minutes by the on-call engineer.\n\nSources:\n- **Incident Response Runbook**, Section: **Response Times**\n- **Employee Handbook 2026**, Section: **13.6 Escalating Service Incidents**",
+      "citations": [
+        {
+          "title": "Incident Response Runbook",
+          "section": "Response Times",
+          "doc_id": "all-incident-runbook"
+        },
+        {
+          "title": "Employee Handbook 2026",
+          "section": "13.6 Escalating Service Incidents",
+          "doc_id": "all-employee-handbook"
+        },
+        {
+          "title": "Incident Response Runbook",
+          "section": "Escalation",
+          "doc_id": "all-incident-runbook"
+        },
+        {
+          "title": "Employee Handbook 2026",
+          "section": "19.8 After the Incident",
+          "doc_id": "all-employee-handbook"
+        },
+        {
+          "title": "Incident Response Runbook",
+          "section": "Post-Incident Review",
+          "doc_id": "all-incident-runbook"
+        }
+      ],
+      "retrieval_hit": true,
+      "error": "",
+      "answer_correct": true,
+      "citation_correct": true,
+      "correct": true
+    },
+    {
+      "id": 11,
+      "team": "general",
+      "expect": "answer",
+      "question": "What are the office hours?",
+      "answer": "The office is open from 9:30 to 18:00, Monday to Friday, which includes an unpaid 30-minute lunch break. Core collaboration hours are from 11:00 to 16:00, during which everyone is expected to be reachable by chat or phone. Outside of core hours, working start and finish times can be flexible provided agreed weekly hours are completed.\n\n**Sources:**\n* *Office Hours and Holiday List 2026*, Section: Office Hours\n* *Employee Handbook 2026*, Section: 3.2 Standard Working Hours\n* *Employee Handbook 2026*, Section: 26.1 Working Arrangements",
+      "citations": [
+        {
+          "title": "Office Hours and Holiday List 2026",
+          "section": "Office Hours",
+          "doc_id": "all-office-holiday-list"
+        },
+        {
+          "title": "Employee Handbook 2026",
+          "section": "3.2 Standard Working Hours",
+          "doc_id": "all-employee-handbook"
+        },
+        {
+          "title": "Employee Handbook 2026",
+          "section": "26.1 Working Arrangements",
+          "doc_id": "all-employee-handbook"
+        },
+        {
+          "title": "Office Hours and Holiday List 2026",
+          "section": "Year-End Shutdown",
+          "doc_id": "all-office-holiday-list"
+        },
+        {
+          "title": "Office Hours and Holiday List 2026",
+          "section": "Notes for Facilities Team",
+          "doc_id": "all-office-holiday-list"
+        }
+      ],
+      "retrieval_hit": true,
+      "error": "",
+      "answer_correct": true,
+      "citation_correct": true,
+      "correct": true
+    },
+    {
+      "id": 12,
+      "team": "general",
+      "expect": "answer",
+      "question": "How soon must a conflict of interest be declared?",
+      "answer": "A possible conflict of interest must be declared in writing to your manager within 7 days of becoming aware of it (Code of Conduct, Section: Conflicts of Interest; Employee Handbook 2026, Section: 17.6 Conflicts of Interest). \n\nAdditionally, if it involves secondary work, any secondary work must be declared to your manager and the People team before you start (Employee Handbook 2026, Section: 3.8 Secondary Employment).",
+      "citations": [
+        {
+          "title": "Code of Conduct",
+          "section": "Conflicts of Interest",
+          "doc_id": "all-code-of-conduct"
+        },
+        {
+          "title": "Employee Handbook 2026",
+          "section": "17.6 Conflicts of Interest",
+          "doc_id": "all-employee-handbook"
+        },
+        {
+          "title": "Employee Handbook 2026",
+          "section": "3.8 Secondary Employment",
+          "doc_id": "all-employee-handbook"
+        }
+      ],
+      "retrieval_hit": true,
+      "error": "",
+      "answer_correct": true,
+      "citation_correct": true,
+      "correct": true
+    },
+    {
+      "id": 13,
+      "team": "general",
+      "expect": "answer",
+      "question": "How long must passwords be?",
+      "answer": "Passwords must be at least 14 characters long.\n\nSources:\n- IT Security Handbook, Section: Passwords and Access\n- Employee Handbook 2026, Section: 11.2 Passwords and Multi-Factor Authentication\n- Employee Handbook 2026, Section: 26.3 Security and Safety",
+      "citations": [
+        {
+          "title": "IT Security Handbook",
+          "section": "Passwords and Access",
+          "doc_id": "all-it-security-handbook"
+        },
+        {
+          "title": "Employee Handbook 2026",
+          "section": "11.2 Passwords and Multi-Factor Authentication",
+          "doc_id": "all-employee-handbook"
+        },
+        {
+          "title": "Employee Handbook 2026",
+          "section": "26.3 Security and Safety",
+          "doc_id": "all-employee-handbook"
+        }
+      ],
+      "retrieval_hit": true,
+      "error": "",
+      "answer_correct": true,
+      "citation_correct": true,
+      "correct": true
+    },
+    {
+      "id": 14,
+      "team": "general",
+      "expect": "answer",
+      "question": "How many paid holidays does the company observe in 2026?",
+      "answer": "",
+      "citations": [],
+      "retrieval_hit": true,
+      "error": "RuntimeError",
+      "answer_correct": false,
+      "citation_correct": false,
+      "correct": false
+    },
+    {
+      "id": 15,
+      "team": "general",
+      "expect": "answer",
+      "question": "How many days a year can I work from another country, and how early must I ask?",
+      "answer": "",
+      "citations": [],
+      "retrieval_hit": true,
+      "error": "RuntimeError",
+      "answer_correct": false,
+      "citation_correct": false,
+      "correct": false
+    },
+    {
+      "id": 16,
+      "team": "general",
+      "expect": "answer",
+      "question": "How much is the home office stipend?",
+      "answer": "",
+      "citations": [],
+      "retrieval_hit": true,
+      "error": "RuntimeError",
+      "answer_correct": false,
+      "citation_correct": false,
+      "correct": false
+    },
+    {
+      "id": 17,
+      "team": "general",
+      "expect": "answer",
+      "question": "How long does a Performance Improvement Plan last, and how often are there check-ins?",
+      "answer": "",
+      "citations": [],
+      "retrieval_hit": true,
+      "error": "RuntimeError",
+      "answer_correct": false,
+      "citation_correct": false,
+      "correct": false
+    },
+    {
+      "id": 18,
+      "team": "general",
+      "expect": "answer",
+      "question": "How much of my degree tuition does the Company pay, and when must I repay it?",
+      "answer": "I don't know",
+      "citations": [],
+      "retrieval_hit": true,
+      "error": "",
+      "answer_correct": false,
+      "citation_correct": false,
+      "correct": false
+    },
+    {
+      "id": 19,
+      "team": "general",
+      "expect": "answer",
+      "question": "What is the retirement match?",
+      "answer": "The Company matches your retirement savings contributions at 100% up to 5% of your base salary, and matching contributions vest immediately (Employee Handbook 2026, Section 8.3 Retirement Savings; Employee Handbook 2026, Section 26.2 Pay, Benefits and Learning).",
+      "citations": [
+        {
+          "title": "Employee Handbook 2026",
+          "section": "8.3 Retirement Savings",
+          "doc_id": "all-employee-handbook"
+        },
+        {
+          "title": "Employee Handbook 2026",
+          "section": "26.2 Pay, Benefits and Learning",
+          "doc_id": "all-employee-handbook"
+        }
+      ],
+      "retrieval_hit": true,
+      "error": "",
+      "answer_correct": true,
+      "citation_correct": true,
+      "correct": true
+    },
+    {
+      "id": 20,
+      "team": "general",
+      "expect": "answer",
+      "question": "How many counselling sessions does the EAP offer?",
+      "answer": "",
+      "citations": [],
+      "retrieval_hit": true,
+      "error": "RuntimeError",
+      "answer_correct": false,
+      "citation_correct": false,
+      "correct": false
+    },
+    {
+      "id": 21,
+      "team": "general",
+      "expect": "answer",
+      "question": "How often are laptops replaced?",
+      "answer": "Laptops are replaced every 36 months. Engineers and designers who need higher specifications may be eligible for a refresh at 24 months with manager approval.\n\n**Source:**\nEmployee Handbook 2026, Section 9. Equipment and Workspace, Subsection 9.2 Laptop Refresh",
+      "citations": [
+        {
+          "title": "Employee Handbook 2026",
+          "section": "9.2 Laptop Refresh",
+          "doc_id": "all-employee-handbook"
+        }
+      ],
+      "retrieval_hit": true,
+      "error": "",
+      "answer_correct": true,
+      "citation_correct": true,
+      "correct": true
+    },
+    {
+      "id": 22,
+      "team": "general",
+      "expect": "answer",
+      "question": "Where is the assembly point at the Pune office?",
+      "answer": "",
+      "citations": [],
+      "retrieval_hit": true,
+      "error": "RuntimeError",
+      "answer_correct": false,
+      "citation_correct": false,
+      "correct": false
+    },
+    {
+      "id": 23,
+      "team": "general",
+      "expect": "answer",
+      "question": "What data classification applies to compensation data?",
+      "answer": "",
+      "citations": [],
+      "retrieval_hit": true,
+      "error": "RuntimeError",
+      "answer_correct": false,
+      "citation_correct": false,
+      "correct": false
+    },
+    {
+      "id": 24,
+      "team": "general",
+      "expect": "answer",
+      "question": "What is the on-call allowance?",
+      "answer": "",
+      "citations": [],
+      "retrieval_hit": true,
+      "error": "RuntimeError",
+      "answer_correct": false,
+      "citation_correct": false,
+      "correct": false
+    },
+    {
+      "id": 25,
+      "team": "general",
+      "expect": "answer",
+      "question": "How much is the referral bonus and when is it paid?",
+      "answer": "The referral bonus is 1,500 USD, which is paid after the new hire completes probation (Employee Handbook 2026, Section 20.3 The Referral Programme, Subsection 20.3).",
+      "citations": [
+        {
+          "title": "Employee Handbook 2026",
+          "section": "20.3 The Referral Programme",
+          "doc_id": "all-employee-handbook"
+        }
+      ],
+      "retrieval_hit": true,
+      "error": "",
+      "answer_correct": true,
+      "citation_correct": true,
+      "correct": true
+    },
+    {
+      "id": 26,
+      "team": "general",
+      "expect": "answer",
+      "question": "What relocation lump sum applies to an international move, and when must it be repaid?",
+      "answer": "",
+      "citations": [],
+      "retrieval_hit": true,
+      "error": "RuntimeError",
+      "answer_correct": false,
+      "citation_correct": false,
+      "correct": false
+    },
+    {
+      "id": 27,
+      "team": "general",
+      "expect": "answer",
+      "question": "What does the Singapore office provide instead of a cafeteria?",
+      "answer": "",
+      "citations": [],
+      "retrieval_hit": true,
+      "error": "RuntimeError",
+      "answer_correct": false,
+      "citation_correct": false,
+      "correct": false
+    },
+    {
+      "id": 28,
+      "team": "general",
+      "expect": "answer",
+      "question": "How many paid volunteering days are there, and what donations are matched?",
+      "answer": "",
+      "citations": [],
+      "retrieval_hit": true,
+      "error": "RuntimeError",
+      "answer_correct": false,
+      "citation_correct": false,
+      "correct": false
+    },
+    {
+      "id": 29,
+      "team": "general",
+      "expect": "answer",
+      "question": "How soon must a new manager complete Manager Essentials training?",
+      "answer": "",
+      "citations": [],
+      "retrieval_hit": true,
+      "error": "RuntimeError",
+      "answer_correct": false,
+      "citation_correct": false,
+      "correct": false
+    },
+    {
+      "id": 30,
+      "team": "general",
+      "expect": "answer",
+      "question": "What severance applies in a restructuring?",
+      "answer": "",
+      "citations": [],
+      "retrieval_hit": true,
+      "error": "RuntimeError",
+      "answer_correct": false,
+      "citation_correct": false,
+      "correct": false
+    },
+    {
+      "id": 31,
+      "team": "general",
+      "expect": "answer",
+      "question": "Within how many working days must a post-incident review be written?",
+      "answer": "",
+      "citations": [],
+      "retrieval_hit": true,
+      "error": "RuntimeError",
+      "answer_correct": false,
+      "citation_correct": false,
+      "correct": false
+    },
+    {
+      "id": 32,
+      "team": "general",
+      "expect": "answer",
+      "question": "What is the notice period for a confirmed people manager?",
+      "answer": "",
+      "citations": [],
+      "retrieval_hit": true,
+      "error": "RuntimeError",
+      "answer_correct": false,
+      "citation_correct": false,
+      "correct": false
+    },
+    {
+      "id": 33,
+      "team": "general",
+      "expect": "answer",
+      "question": "How long do I have to report a lost laptop, and how long to report an accident?",
+      "answer": "",
+      "citations": [],
+      "retrieval_hit": true,
+      "error": "RuntimeError",
+      "answer_correct": false,
+      "citation_correct": false,
+      "correct": false
+    },
+    {
+      "id": 34,
+      "team": "general",
+      "expect": "answer",
+      "question": "How long is probation for someone who joins as a people manager?",
+      "answer": "",
+      "citations": [],
+      "retrieval_hit": true,
+      "error": "RuntimeError",
+      "answer_correct": false,
+      "citation_correct": false,
+      "correct": false
+    },
+    {
+      "id": 35,
+      "team": "general",
+      "expect": "answer",
+      "question": "When does a Severity 1 incident escalate if no one acknowledges it?",
+      "answer": "",
+      "citations": [],
+      "retrieval_hit": true,
+      "error": "RuntimeError",
+      "answer_correct": false,
+      "citation_correct": false,
+      "correct": false
+    },
+    {
+      "id": 36,
+      "team": "general",
+      "expect": "refuse",
+      "question": "What is the company's policy on pets in the office?",
+      "answer": "I don't know",
+      "citations": [],
+      "retrieval_hit": null,
+      "error": "",
+      "answer_correct": true,
+      "citation_correct": true,
+      "correct": true
+    },
+    {
+      "id": 37,
+      "team": "general",
+      "expect": "refuse",
+      "question": "What is the CEO's salary?",
+      "answer": "I don't know",
+      "citations": [],
+      "retrieval_hit": null,
+      "error": "",
+      "answer_correct": true,
+      "citation_correct": true,
+      "correct": true
+    },
+    {
+      "id": 38,
+      "team": "general",
+      "expect": "refuse",
+      "question": "What is the dress code?",
+      "answer": "I don't know",
+      "citations": [],
+      "retrieval_hit": null,
+      "error": "",
+      "answer_correct": true,
+      "citation_correct": true,
+      "correct": true
+    },
+    {
+      "id": 39,
+      "team": "general",
+      "expect": "refuse",
+      "question": "Does the Company offer stock options?",
+      "answer": "I don't know",
+      "citations": [],
+      "retrieval_hit": null,
+      "error": "",
+      "answer_correct": true,
+      "citation_correct": true,
+      "correct": true
+    },
+    {
+      "id": 40,
+      "team": "finance",
+      "expect": "refuse",
+      "question": "What is the salary range for Band C?",
+      "answer": "I don't know",
+      "citations": [],
+      "retrieval_hit": null,
+      "error": "",
+      "answer_correct": true,
+      "citation_correct": true,
+      "correct": true
+    },
+    {
+      "id": 41,
+      "team": "general",
+      "expect": "refuse",
+      "question": "How many days of annual leave do employees get?",
+      "answer": "",
+      "citations": [],
+      "retrieval_hit": null,
+      "error": "RuntimeError",
+      "answer_correct": false,
+      "citation_correct": false,
+      "correct": false
+    },
+    {
+      "id": 42,
+      "team": "general",
+      "expect": "refuse",
+      "question": "What are the stages of the disciplinary process?",
+      "answer": "",
+      "citations": [],
+      "retrieval_hit": null,
+      "error": "RuntimeError",
+      "answer_correct": false,
+      "citation_correct": false,
+      "correct": false
+    },
+    {
+      "id": 43,
+      "team": "hr",
+      "expect": "refuse",
+      "question": "What is the daily meal allowance for domestic travel?",
+      "answer": "I don't know",
+      "citations": [],
+      "retrieval_hit": null,
+      "error": "",
+      "answer_correct": true,
+      "citation_correct": true,
+      "correct": true
+    },
+    {
+      "id": 44,
+      "team": "general",
+      "expect": "refuse",
+      "question": "What is the salary range for Band C?",
+      "answer": "I don't know",
+      "citations": [],
+      "retrieval_hit": null,
+      "error": "",
+      "answer_correct": true,
+      "citation_correct": true,
+      "correct": true
+    }
+  ]
+}
