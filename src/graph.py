@@ -132,7 +132,7 @@ def _gemini_key() -> str:
 
 
 def _gemini(api_key: str, system: str, user: str) -> str:
-    model = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash")
+    model = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
     response = httpx.post(
         f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
         headers={"x-goog-api-key": api_key, "content-type": "application/json"},

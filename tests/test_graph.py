@@ -56,7 +56,7 @@ def test_gemini_key_is_used_ahead_of_other_providers(monkeypatch):
 
     assert complete("system text", "user text") == "9:30 to 18:00"
     assert captured["url"] == (
-        "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
+        "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
     )
     assert captured["api_key_header"] == "gemini-test"
     assert captured["authorization"] is None
